@@ -1,4 +1,5 @@
 Record=TopLevelDocument|FileName=Connectors.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=Connectors.SchDoc|FileName=ICM42688P.SchDoc|SheetNumber=6
 Record=NoMainPathDocument|SourceDocument=Connectors.SchDoc|FileName=KillSw.SchDoc|SheetNumber=4
 Record=NoMainPathDocument|SourceDocument=Connectors.SchDoc|FileName=Power_supply.SchDoc|SheetNumber=2
 Record=NoMainPathDocument|SourceDocument=Connectors.SchDoc|FileName=RP4B.SchDoc|SheetNumber=1
